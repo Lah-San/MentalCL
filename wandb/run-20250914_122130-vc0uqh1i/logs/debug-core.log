@@ -1,0 +1,16 @@
+{"time":"2025-09-14T12:21:30.754244924Z","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmpv1t_3hnb/port-46171.txt","pid":46171,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-09-14T12:21:30.755520824Z","level":"INFO","msg":"server: will exit if parent process dies","ppid":46171}
+{"time":"2025-09-14T12:21:30.755454323Z","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-46171-46318-2588429251/socket","Net":"unix"}}
+{"time":"2025-09-14T12:21:30.938516745Z","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2025-09-14T12:21:30.94548306Z","level":"INFO","msg":"handleInformInit: received","streamId":"vc0uqh1i","id":"1(@)"}
+{"time":"2025-09-14T12:21:31.267058176Z","level":"INFO","msg":"handleInformInit: stream started","streamId":"vc0uqh1i","id":"1(@)"}
+{"time":"2025-09-14T12:26:14.92092704Z","level":"INFO","msg":"handleInformFinish: finish message received","streamId":"vc0uqh1i","id":"1(@)"}
+{"time":"2025-09-14T12:26:14.922392831Z","level":"INFO","msg":"handleInformFinish: stream closed","streamId":"vc0uqh1i","id":"1(@)"}
+{"time":"2025-09-14T12:26:14.922407191Z","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"1(@)"}
+{"time":"2025-09-14T12:26:14.922432291Z","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"1(@)"}
+{"time":"2025-09-14T12:26:14.922444921Z","level":"INFO","msg":"connection: closing","id":"1(@)"}
+{"time":"2025-09-14T12:26:14.922471072Z","level":"INFO","msg":"server is shutting down"}
+{"time":"2025-09-14T12:26:14.922494402Z","level":"INFO","msg":"connection: closed successfully","id":"1(@)"}
+{"time":"2025-09-14T12:26:14.922499592Z","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"1(@)"}
+{"time":"2025-09-14T12:26:14.922591592Z","level":"INFO","msg":"server: listener closed","addr":{"Name":"/tmp/wandb-46171-46318-2588429251/socket","Net":"unix"}}
+{"time":"2025-09-14T12:26:14.922630643Z","level":"INFO","msg":"server is closed"}

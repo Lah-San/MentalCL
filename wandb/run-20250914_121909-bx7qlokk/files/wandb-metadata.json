@@ -1,0 +1,17 @@
+{
+  "os":  "Linux-6.11.0-26-generic-x86_64-with-glibc2.35",
+  "python":  "CPython 3.11.11",
+  "startedAt":  "2025-09-14T12:19:09.634318Z",
+  "program":  "/root/MentalQLM/multi_class_finetuning/DEP-SEVERITY.py",
+  "codePath":  "multi_class_finetuning/DEP-SEVERITY.py",
+  "codePathLocal":  "multi_class_finetuning/DEP-SEVERITY.py",
+  "git":  {
+    "remote":  "https://github.com/tortorish/MentalQLM.git",
+    "commit":  "f012c0bb0f9c9415ef4bc79a5fd663d4021a9179"
+  },
+  "email":  "worklahiru87@gmail.com",
+  "root":  "/root/MentalQLM",
+  "host":  "4c91490e0b5e",
+  "executable":  "/usr/bin/python",
+  "writerId":  "7rx6payw8orgphwlasblwibarlgynmem"
+}

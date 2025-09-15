@@ -1,0 +1,50 @@
+[34m[1mwandb[0m: Detected [huggingface_hub.inference] in use.
+[34m[1mwandb[0m: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+[34m[1mwandb[0m: For more information, check out the docs at: https://weave-docs.wandb.ai/
+  0%|▍                                                                                                                | 82/23145 [00:25<1:48:28,  3.54it/s]Traceback (most recent call last):
+{'loss': 2.2495, 'grad_norm': 1.703020453453064, 'learning_rate': 4.999999631518779e-05, 'epoch': 0.0, 'num_input_tokens_seen': 39040, 'train_runtime': 4.2447, 'train_tokens_per_second': 9197.32}
+{'loss': 1.9221, 'grad_norm': 1.0331746339797974, 'learning_rate': 4.999998134564004e-05, 'epoch': 0.01, 'num_input_tokens_seen': 79488, 'train_runtime': 5.8184, 'train_tokens_per_second': 13661.569}
+{'loss': 1.7613, 'grad_norm': 0.9969538450241089, 'learning_rate': 4.999995486106286e-05, 'epoch': 0.01, 'num_input_tokens_seen': 112896, 'train_runtime': 7.3467, 'train_tokens_per_second': 15366.813}
+{'loss': 1.6181, 'grad_norm': 0.8287855386734009, 'learning_rate': 4.999991686146847e-05, 'epoch': 0.01, 'num_input_tokens_seen': 146816, 'train_runtime': 8.7719, 'train_tokens_per_second': 16737.016}
+{'loss': 1.3757, 'grad_norm': 0.8949962854385376, 'learning_rate': 4.999986734687436e-05, 'epoch': 0.02, 'num_input_tokens_seen': 181120, 'train_runtime': 10.1559, 'train_tokens_per_second': 17833.929}
+{'loss': 1.3978, 'grad_norm': 0.9324082732200623, 'learning_rate': 4.9999806317303345e-05, 'epoch': 0.02, 'num_input_tokens_seen': 220544, 'train_runtime': 11.7107, 'train_tokens_per_second': 18832.761}
+{'loss': 1.2822, 'grad_norm': 0.9751911759376526, 'learning_rate': 4.999973377278353e-05, 'epoch': 0.02, 'num_input_tokens_seen': 254464, 'train_runtime': 13.1856, 'train_tokens_per_second': 19298.617}
+{'loss': 1.0676, 'grad_norm': 0.8940069079399109, 'learning_rate': 4.9999649713348335e-05, 'epoch': 0.03, 'num_input_tokens_seen': 287232, 'train_runtime': 14.7754, 'train_tokens_per_second': 19439.918}
+{'loss': 1.153, 'grad_norm': 0.9668395519256592, 'learning_rate': 4.999955413903647e-05, 'epoch': 0.03, 'num_input_tokens_seen': 325248, 'train_runtime': 16.2667, 'train_tokens_per_second': 19994.653}
+{'loss': 1.147, 'grad_norm': 0.855068564414978, 'learning_rate': 4.9999447049891965e-05, 'epoch': 0.03, 'num_input_tokens_seen': 362752, 'train_runtime': 17.7414, 'train_tokens_per_second': 20446.665}
+{'loss': 1.0064, 'grad_norm': 0.8627937436103821, 'learning_rate': 4.999932844596413e-05, 'epoch': 0.04, 'num_input_tokens_seen': 395776, 'train_runtime': 19.1279, 'train_tokens_per_second': 20691.073}
+{'loss': 0.9176, 'grad_norm': 0.8530469536781311, 'learning_rate': 4.9999198327307614e-05, 'epoch': 0.04, 'num_input_tokens_seen': 432384, 'train_runtime': 20.5884, 'train_tokens_per_second': 21001.314}
+{'loss': 0.9316, 'grad_norm': 0.6791602969169617, 'learning_rate': 4.999905669398234e-05, 'epoch': 0.04, 'num_input_tokens_seen': 467968, 'train_runtime': 22.0491, 'train_tokens_per_second': 21223.95}
+{'loss': 0.8977, 'grad_norm': 0.8879700303077698, 'learning_rate': 4.999890354605355e-05, 'epoch': 0.05, 'num_input_tokens_seen': 498688, 'train_runtime': 23.4267, 'train_tokens_per_second': 21287.2}
+{'loss': 0.8721, 'grad_norm': 0.9628722667694092, 'learning_rate': 4.999873888359177e-05, 'epoch': 0.05, 'num_input_tokens_seen': 531456, 'train_runtime': 24.8196, 'train_tokens_per_second': 21412.741}
+{'loss': 0.9337, 'grad_norm': 0.7791027426719666, 'learning_rate': 4.9998562706672854e-05, 'epoch': 0.05, 'num_input_tokens_seen': 568576, 'train_runtime': 26.3266, 'train_tokens_per_second': 21596.976}
+  File "/usr/local/bin/llamafactory-cli", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/MentalQLM/LLaMA-Factory/src/llamafactory/cli.py", line 151, in main
+    COMMAND_MAP[command]()
+  File "/root/MentalQLM/LLaMA-Factory/src/llamafactory/train/tuner.py", line 110, in run_exp
+    _training_function(config={"args": args, "callbacks": callbacks})
+  File "/root/MentalQLM/LLaMA-Factory/src/llamafactory/train/tuner.py", line 72, in _training_function
+    run_sft(model_args, data_args, training_args, finetuning_args, generating_args, callbacks)
+  File "/root/MentalQLM/LLaMA-Factory/src/llamafactory/train/sft/workflow.py", line 96, in run_sft
+    train_result = trainer.train(resume_from_checkpoint=training_args.resume_from_checkpoint)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/transformers/trainer.py", line 2328, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/transformers/trainer.py", line 2672, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/transformers/trainer.py", line 4060, in training_step
+    self.accelerator.backward(loss, **kwargs)
+  File "/usr/local/lib/python3.11/dist-packages/accelerate/accelerator.py", line 2734, in backward
+    loss.backward(**kwargs)
+  File "/usr/local/lib/python3.11/dist-packages/torch/_tensor.py", line 648, in backward
+    torch.autograd.backward(
+  File "/usr/local/lib/python3.11/dist-packages/torch/autograd/__init__.py", line 353, in backward
+    _engine_run_backward(
+  File "/usr/local/lib/python3.11/dist-packages/torch/autograd/graph.py", line 824, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

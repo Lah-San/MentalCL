@@ -1,0 +1,95 @@
+The following generation flags are not valid and may be ignored: ['output_hidden_states']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+trainable params: 393,216 || all params: 464,380,928 || trainable%: 0.0847
+Iter:     50,  Train Loss:  2.21,  Train f1: 0.0786,  Val Loss:  2.226,  Val f1: 0.0903,  test f1: 0.0776, learning rate: 2e-05
+Iter:    100,  Train Loss:  2.16,  Train f1: 0.215,  Val Loss:  2.179,  Val f1: 0.164,  test f1: 0.184, learning rate: 2e-05
+Iter:    150,  Train Loss:  2.18,  Train f1: 0.0929,  Val Loss:  2.177,  Val f1: 0.134,  test f1: 0.171, learning rate: 2e-05
+Iter:    200,  Train Loss:  2.19,  Train f1: 0.156,  Val Loss:  2.183,  Val f1: 0.147,  test f1: 0.183, learning rate: 2e-05
+Iter:    250,  Train Loss:   2.1,  Train f1: 0.201,  Val Loss:  2.142,  Val f1: 0.168,  test f1: 0.239, learning rate: 2e-05
+Iter:    300,  Train Loss:  2.16,  Train f1: 0.119,  Val Loss:   2.14,  Val f1: 0.185,  test f1: 0.228, learning rate: 2e-05
+Iter:    350,  Train Loss:  2.03,  Train f1: 0.193,  Val Loss:   2.13,  Val f1: 0.185,  test f1: 0.254, learning rate: 2e-05
+Iter:    400,  Train Loss:   2.0,  Train f1: 0.341,  Val Loss:  2.113,  Val f1: 0.237,  test f1: 0.271, learning rate: 2e-05
+Iter:    450,  Train Loss:  2.12,  Train f1: 0.208,  Val Loss:  2.067,  Val f1: 0.319,  test f1: 0.341, learning rate: 2e-05
+Iter:    500,  Train Loss:  1.99,  Train f1: 0.252,  Val Loss:  2.088,  Val f1: 0.254,  test f1: 0.302, learning rate: 2e-05
+Iter:    550,  Train Loss:  2.05,  Train f1: 0.182,  Val Loss:  2.032,  Val f1: 0.309,  test f1: 0.344, learning rate: 2e-05
+Iter:    600,  Train Loss:  2.12,  Train f1: 0.155,  Val Loss:  1.991,  Val f1: 0.302,  test f1: 0.367, learning rate: 2e-05
+Iter:    650,  Train Loss:  1.91,  Train f1: 0.371,  Val Loss:  1.949,  Val f1: 0.365,  test f1: 0.405, learning rate: 2e-05
+Iter:    700,  Train Loss:  1.78,  Train f1: 0.355,  Val Loss:   1.88,  Val f1: 0.401,  test f1: 0.438, learning rate: 2e-05
+Iter:    750,  Train Loss:  1.83,  Train f1:  0.34,  Val Loss:   1.87,  Val f1: 0.427,  test f1: 0.437, learning rate: 2e-05
+Iter:    800,  Train Loss:  1.71,  Train f1: 0.464,  Val Loss:  1.817,  Val f1: 0.434,  test f1: 0.456, learning rate: 2e-05
+Iter:    850,  Train Loss:  1.62,  Train f1: 0.396,  Val Loss:  1.784,  Val f1: 0.464,  test f1: 0.468, learning rate: 2e-05
+Iter:    900,  Train Loss:  1.73,  Train f1: 0.394,  Val Loss:  1.741,  Val f1: 0.455,  test f1:  0.48, learning rate: 2e-05
+Iter:    950,  Train Loss:  1.75,  Train f1: 0.388,  Val Loss:  1.738,  Val f1: 0.478,  test f1: 0.488, learning rate: 2e-05
+Iter:   1000,  Train Loss:  1.66,  Train f1: 0.343,  Val Loss:  1.682,  Val f1: 0.492,  test f1: 0.497, learning rate: 2e-05
+Iter:   1050,  Train Loss:  1.64,  Train f1: 0.385,  Val Loss:  1.659,  Val f1:   0.5,  test f1: 0.505, learning rate: 2e-05
+Iter:   1100,  Train Loss:  1.69,  Train f1:  0.33,  Val Loss:  1.624,  Val f1:  0.51,  test f1: 0.503, learning rate: 2e-05
+Iter:   1150,  Train Loss:   1.6,  Train f1:  0.53,  Val Loss:  1.613,  Val f1: 0.521,  test f1: 0.515, learning rate: 2e-05
+Iter:   1200,  Train Loss:  1.63,  Train f1: 0.419,  Val Loss:  1.579,  Val f1: 0.508,  test f1: 0.521, learning rate: 2e-05
+Iter:   1250,  Train Loss:  1.67,  Train f1: 0.378,  Val Loss:   1.58,  Val f1: 0.514,  test f1: 0.522, learning rate: 2e-05
+Iter:   1300,  Train Loss:  1.22,  Train f1: 0.596,  Val Loss:  1.551,  Val f1: 0.533,  test f1: 0.519, learning rate: 2e-05
+Iter:   1350,  Train Loss:   1.7,  Train f1:  0.41,  Val Loss:   1.53,  Val f1: 0.535,  test f1: 0.545, learning rate: 2e-05
+Iter:   1400,  Train Loss:  1.52,  Train f1: 0.559,  Val Loss:  1.539,  Val f1: 0.537,  test f1:  0.54, learning rate: 2e-05
+Iter:   1450,  Train Loss:  1.39,  Train f1: 0.531,  Val Loss:  1.515,  Val f1: 0.554,  test f1: 0.556, learning rate: 2e-05
+Iter:   1500,  Train Loss:  1.66,  Train f1: 0.396,  Val Loss:  1.508,  Val f1: 0.549,  test f1: 0.548, learning rate: 2e-05
+Iter:   1550,  Train Loss:  1.44,  Train f1: 0.517,  Val Loss:  1.491,  Val f1: 0.549,  test f1: 0.543, learning rate: 2e-05
+Iter:   1600,  Train Loss:  1.53,  Train f1: 0.412,  Val Loss:  1.475,  Val f1: 0.559,  test f1: 0.555, learning rate: 2e-05
+Iter:   1650,  Train Loss:  1.23,  Train f1: 0.525,  Val Loss:  1.522,  Val f1: 0.546,  test f1: 0.553, learning rate: 2e-05
+Iter:   1700,  Train Loss:  1.28,  Train f1: 0.655,  Val Loss:   1.46,  Val f1: 0.559,  test f1:  0.55, learning rate: 2e-05
+Iter:   1750,  Train Loss:   1.5,  Train f1: 0.543,  Val Loss:  1.502,  Val f1: 0.553,  test f1:  0.56, learning rate: 2e-05
+Iter:   1800,  Train Loss:  1.23,  Train f1: 0.652,  Val Loss:   1.47,  Val f1: 0.565,  test f1: 0.576, learning rate: 2e-05
+Iter:   1850,  Train Loss:   1.7,  Train f1: 0.478,  Val Loss:  1.448,  Val f1: 0.561,  test f1: 0.569, learning rate: 2e-05
+Iter:   1900,  Train Loss:  1.43,  Train f1: 0.522,  Val Loss:  1.466,  Val f1: 0.572,  test f1: 0.577, learning rate: 2e-05
+Iter:   1950,  Train Loss:  1.04,  Train f1: 0.696,  Val Loss:  1.466,  Val f1: 0.565,  test f1: 0.567, learning rate: 2e-05
+Iter:   2000,  Train Loss:  1.17,  Train f1: 0.705,  Val Loss:  1.443,  Val f1: 0.567,  test f1:  0.58, learning rate: 2e-05
+Iter:   2050,  Train Loss:  1.07,  Train f1: 0.751,  Val Loss:   1.45,  Val f1: 0.574,  test f1: 0.585, learning rate: 2e-05
+Iter:   2100,  Train Loss:  1.13,  Train f1: 0.621,  Val Loss:  1.451,  Val f1: 0.573,  test f1: 0.564, learning rate: 2e-05
+Iter:   2150,  Train Loss:  1.21,  Train f1:  0.66,  Val Loss:  1.448,  Val f1: 0.561,  test f1: 0.566, learning rate: 2e-05
+Iter:   2200,  Train Loss:  1.28,  Train f1: 0.709,  Val Loss:  1.426,  Val f1: 0.592,  test f1: 0.575, learning rate: 2e-05
+Iter:   2250,  Train Loss:  1.18,  Train f1: 0.553,  Val Loss:  1.446,  Val f1: 0.581,  test f1: 0.574, learning rate: 2e-05
+Iter:   2300,  Train Loss:  1.22,  Train f1: 0.677,  Val Loss:  1.419,  Val f1: 0.581,  test f1: 0.571, learning rate: 2e-05
+Iter:   2350,  Train Loss:  1.21,  Train f1: 0.708,  Val Loss:  1.455,  Val f1: 0.578,  test f1: 0.566, learning rate: 2e-05
+Iter:   2400,  Train Loss:  1.04,  Train f1: 0.639,  Val Loss:  1.446,  Val f1: 0.587,  test f1: 0.573, learning rate: 2e-05
+Iter:   2450,  Train Loss:  1.05,  Train f1: 0.667,  Val Loss:  1.434,  Val f1:  0.58,  test f1: 0.574, learning rate: 2e-05
+Iter:   2500,  Train Loss:  1.14,  Train f1:  0.62,  Val Loss:  1.436,  Val f1: 0.579,  test f1: 0.588, learning rate: 2e-05
+Test Loss:   1.4,  Test F1:   0.59
+Precision, Recall and F1-Score...
+              precision    recall  f1-score   support
+
+           0     0.8058    0.4882    0.6081       170
+           1     0.7895    0.7059    0.7453        85
+           2     0.6282    0.6533    0.6405        75
+           3     0.4615    0.4068    0.4324        59
+           4     0.7197    0.7143    0.7170       133
+           5     0.6329    0.6849    0.6579        73
+           6     0.1786    0.1163    0.1408        43
+           7     0.2586    0.5172    0.3448        29
+           8     0.0897    0.4118    0.1474        17
+
+    accuracy                         0.5673       684
+   macro avg     0.5072    0.5221    0.4927       684
+weighted avg     0.6390    0.5673    0.5880       684
+
+No optimization for a long time, auto-stopping...
+Test Loss:   1.4,  Test F1:   0.59
+Precision, Recall and F1-Score...
+              precision    recall  f1-score   support
+
+           0     0.8058    0.4882    0.6081       170
+           1     0.7895    0.7059    0.7453        85
+           2     0.6282    0.6533    0.6405        75
+           3     0.4615    0.4068    0.4324        59
+           4     0.7197    0.7143    0.7170       133
+           5     0.6329    0.6849    0.6579        73
+           6     0.1786    0.1163    0.1408        43
+           7     0.2586    0.5172    0.3448        29
+           8     0.0897    0.4118    0.1474        17
+
+    accuracy                         0.5673       684
+   macro avg     0.5072    0.5221    0.4927       684
+weighted avg     0.6390    0.5673    0.5880       684
+
+Saving LoRA2-SAD adapter to LoRA2-SAD-model...
+Error saving LoRA adapter: 'Qwen_LoRA' object has no attribute 'save_pretrained'
+Model weights saved to LoRA2-SAD-model/pytorch_model.bin
+Tokenizer saved to LoRA2-SAD-model
+Test predictions saved to LoRA2-SAD-model/test_predictions.npy
+LoRA2-SAD model saved in: /root/MentalQLM/LoRA2-SAD-model

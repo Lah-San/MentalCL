@@ -1,0 +1,15 @@
+{"time":"2025-09-14T11:18:00.12155441Z","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmpr6d02_5w/port-44085.txt","pid":44085,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-09-14T11:18:00.122456188Z","level":"INFO","msg":"server: will exit if parent process dies","ppid":44085}
+{"time":"2025-09-14T11:18:00.122406957Z","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-44085-44245-4039019550/socket","Net":"unix"}}
+{"time":"2025-09-14T11:18:00.306850334Z","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2025-09-14T11:18:00.315139569Z","level":"INFO","msg":"handleInformInit: received","streamId":"6vjwvakc","id":"1(@)"}
+{"time":"2025-09-14T11:18:00.6743714Z","level":"INFO","msg":"handleInformInit: stream started","streamId":"6vjwvakc","id":"1(@)"}
+{"time":"2025-09-14T11:18:01.483359064Z","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"1(@)"}
+{"time":"2025-09-14T11:18:01.483442374Z","level":"INFO","msg":"connection: closing","id":"1(@)"}
+{"time":"2025-09-14T11:18:01.483470795Z","level":"INFO","msg":"server is shutting down"}
+{"time":"2025-09-14T11:18:01.483554655Z","level":"INFO","msg":"connection: closed successfully","id":"1(@)"}
+{"time":"2025-09-14T11:18:01.483578455Z","level":"INFO","msg":"server: listener closed","addr":{"Name":"/tmp/wandb-44085-44245-4039019550/socket","Net":"unix"}}
+{"time":"2025-09-14T11:18:01.724571501Z","level":"ERROR","msg":"processOutgoingData: flush error","error":"write unix /tmp/wandb-44085-44245-4039019550/socket->@: use of closed network connection","id":"1(@)"}
+{"time":"2025-09-14T11:18:02.938504669Z","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"1(@)"}
+{"time":"2025-09-14T11:18:02.9385392Z","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"1(@)"}
+{"time":"2025-09-14T11:18:02.93855727Z","level":"INFO","msg":"server is closed"}

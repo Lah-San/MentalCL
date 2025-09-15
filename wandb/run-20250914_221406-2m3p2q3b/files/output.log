@@ -1,0 +1,38 @@
+[34m[1mwandb[0m: Detected [huggingface_hub.inference] in use.
+[34m[1mwandb[0m: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+[34m[1mwandb[0m: For more information, check out the docs at: https://weave-docs.wandb.ai/
+  0%|                                                                                                                 | 24/23145 [00:07<1:44:42,  3.68it/s]Traceback (most recent call last):
+{'loss': 2.2492, 'grad_norm': 1.7048994302749634, 'learning_rate': 4.999999631518779e-05, 'epoch': 0.0, 'num_input_tokens_seen': 39040, 'train_runtime': 10.9393, 'train_tokens_per_second': 3568.77}
+{'loss': 1.9216, 'grad_norm': 1.0311700105667114, 'learning_rate': 4.999998134564004e-05, 'epoch': 0.01, 'num_input_tokens_seen': 79488, 'train_runtime': 12.5154, 'train_tokens_per_second': 6351.215}
+{'loss': 1.7613, 'grad_norm': 0.9952382445335388, 'learning_rate': 4.999995486106286e-05, 'epoch': 0.01, 'num_input_tokens_seen': 112896, 'train_runtime': 13.8829, 'train_tokens_per_second': 8132.011}
+{'loss': 1.6177, 'grad_norm': 0.8299350142478943, 'learning_rate': 4.999991686146847e-05, 'epoch': 0.01, 'num_input_tokens_seen': 146816, 'train_runtime': 15.3031, 'train_tokens_per_second': 9593.87}
+  File "/usr/local/bin/llamafactory-cli", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/MentalQLM/LLaMA-Factory/src/llamafactory/cli.py", line 151, in main
+    COMMAND_MAP[command]()
+  File "/root/MentalQLM/LLaMA-Factory/src/llamafactory/train/tuner.py", line 110, in run_exp
+    _training_function(config={"args": args, "callbacks": callbacks})
+  File "/root/MentalQLM/LLaMA-Factory/src/llamafactory/train/tuner.py", line 72, in _training_function
+    run_sft(model_args, data_args, training_args, finetuning_args, generating_args, callbacks)
+  File "/root/MentalQLM/LLaMA-Factory/src/llamafactory/train/sft/workflow.py", line 96, in run_sft
+    train_result = trainer.train(resume_from_checkpoint=training_args.resume_from_checkpoint)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/transformers/trainer.py", line 2328, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/transformers/trainer.py", line 2672, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/transformers/trainer.py", line 4060, in training_step
+    self.accelerator.backward(loss, **kwargs)
+  File "/usr/local/lib/python3.11/dist-packages/accelerate/accelerator.py", line 2734, in backward
+    loss.backward(**kwargs)
+  File "/usr/local/lib/python3.11/dist-packages/torch/_tensor.py", line 648, in backward
+    torch.autograd.backward(
+  File "/usr/local/lib/python3.11/dist-packages/torch/autograd/__init__.py", line 353, in backward
+    _engine_run_backward(
+  File "/usr/local/lib/python3.11/dist-packages/torch/autograd/graph.py", line 824, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

@@ -1,0 +1,14 @@
+{"time":"2025-09-14T22:14:06.073952981Z","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmpndvo14zf/port-93949.txt","pid":93949,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-09-14T22:14:06.074696737Z","level":"INFO","msg":"server: will exit if parent process dies","ppid":93949}
+{"time":"2025-09-14T22:14:06.074669857Z","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-93949-94126-3861913071/socket","Net":"unix"}}
+{"time":"2025-09-14T22:14:06.261743403Z","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2025-09-14T22:14:06.269549677Z","level":"INFO","msg":"handleInformInit: received","streamId":"2m3p2q3b","id":"1(@)"}
+{"time":"2025-09-14T22:14:10.676039734Z","level":"INFO","msg":"handleInformInit: stream started","streamId":"2m3p2q3b","id":"1(@)"}
+{"time":"2025-09-14T22:14:19.025272238Z","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"1(@)"}
+{"time":"2025-09-14T22:14:19.02543367Z","level":"INFO","msg":"connection: closing","id":"1(@)"}
+{"time":"2025-09-14T22:14:19.025492181Z","level":"INFO","msg":"connection: closed successfully","id":"1(@)"}
+{"time":"2025-09-14T22:14:19.025499221Z","level":"INFO","msg":"server is shutting down"}
+{"time":"2025-09-14T22:14:19.025581382Z","level":"INFO","msg":"server: listener closed","addr":{"Name":"/tmp/wandb-93949-94126-3861913071/socket","Net":"unix"}}
+{"time":"2025-09-14T22:14:19.993444732Z","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"1(@)"}
+{"time":"2025-09-14T22:14:19.993491152Z","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"1(@)"}
+{"time":"2025-09-14T22:14:19.993506652Z","level":"INFO","msg":"server is closed"}

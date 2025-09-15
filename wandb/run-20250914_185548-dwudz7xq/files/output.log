@@ -1,0 +1,14 @@
+[34m[1mwandb[0m: Detected [huggingface_hub.inference] in use.
+[34m[1mwandb[0m: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+[34m[1mwandb[0m: For more information, check out the docs at: https://weave-docs.wandb.ai/
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1543/1543 [2:39:19<00:00,  6.20s/it]
+***** predict metrics *****
+  predict_bleu-4                 =     8.5764
+  predict_model_preparation_time =     0.0025
+  predict_rouge-1                =     2.3947
+  predict_rouge-2                =      0.001
+  predict_rouge-l                =     2.1903
+  predict_runtime                = 2:39:24.49
+  predict_samples_per_second     =       2.58
+  predict_steps_per_second       =      0.161
+[INFO|2025-09-14 18:55:49] llamafactory.train.sft.trainer:143 >> Saving prediction results to /root/MentalQLM/evaluation_results/dep_severity_eval_14_09_2025_11_47PM/generated_predictions.jsonl

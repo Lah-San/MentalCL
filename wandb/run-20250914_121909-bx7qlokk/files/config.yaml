@@ -1,0 +1,57 @@
+_wandb:
+    value:
+        cli_version: 0.21.4
+        e:
+            7rx6payw8orgphwlasblwibarlgynmem:
+                codePath: multi_class_finetuning/DEP-SEVERITY.py
+                codePathLocal: multi_class_finetuning/DEP-SEVERITY.py
+                email: worklahiru87@gmail.com
+                executable: /usr/bin/python
+                git:
+                    commit: f012c0bb0f9c9415ef4bc79a5fd663d4021a9179
+                    remote: https://github.com/tortorish/MentalQLM.git
+                host: 4c91490e0b5e
+                os: Linux-6.11.0-26-generic-x86_64-with-glibc2.35
+                program: /root/MentalQLM/multi_class_finetuning/DEP-SEVERITY.py
+                python: CPython 3.11.11
+                root: /root/MentalQLM
+                startedAt: "2025-09-14T12:19:09.634318Z"
+                writerId: 7rx6payw8orgphwlasblwibarlgynmem
+        m: []
+        python_version: 3.11.11
+        t:
+            "1":
+                - 1
+                - 5
+                - 11
+                - 41
+                - 49
+                - 53
+                - 71
+                - 98
+                - 105
+            "2":
+                - 1
+                - 5
+                - 11
+                - 41
+                - 49
+                - 53
+                - 71
+                - 98
+                - 105
+            "3":
+                - 16
+            "4": 3.11.11
+            "5": 0.21.4
+            "6": 4.56.1
+            "12": 0.21.4
+            "13": linux-x86_64
+base_model:
+    value: Merged-LoRA1
+epochs:
+    value: 30
+model_name:
+    value: LoRA2-DEP-SEVERITY
+output_dir:
+    value: LoRA2-model

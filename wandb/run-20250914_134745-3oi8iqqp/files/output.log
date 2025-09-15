@@ -1,0 +1,21 @@
+The following generation flags are not valid and may be ignored: ['output_hidden_states']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+trainable params: 393,216 || all params: 464,380,928 || trainable%: 0.0847
+Starting LoRA2-DEP training...
+Iter:     50,  Train Loss:  1.43,  Train f1: 0.0962,  Val Loss:  1.299,  Val f1: 0.576,  test f1: 0.605, learning rate:0.0002
+Iter:    100,  Train Loss:  1.26,  Train f1: 0.586,  Val Loss:  1.219,  Val f1: 0.585,  test f1:  0.62, learning rate:0.0002
+Iter:    150,  Train Loss:  1.12,  Train f1: 0.744,  Val Loss:  1.127,  Val f1: 0.662,  test f1: 0.675, learning rate:0.0002
+Iter:    200,  Train Loss: 0.895,  Train f1: 0.646,  Val Loss: 0.9276,  Val f1: 0.714,  test f1: 0.715, learning rate:0.0002
+Traceback (most recent call last):
+  File "/root/MentalQLM/multi_class_finetuning/DEP-SEVERITY.py", line 105, in <module>
+    predictions = train_val_epoch(EPOCHS, model, train_loader, val_loader,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/MentalQLM/functions/train_utils.py", line 144, in train_val_epoch
+    loss.backward()
+  File "/usr/local/lib/python3.11/dist-packages/torch/_tensor.py", line 648, in backward
+    torch.autograd.backward(
+  File "/usr/local/lib/python3.11/dist-packages/torch/autograd/__init__.py", line 353, in backward
+    _engine_run_backward(
+  File "/usr/local/lib/python3.11/dist-packages/torch/autograd/graph.py", line 824, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

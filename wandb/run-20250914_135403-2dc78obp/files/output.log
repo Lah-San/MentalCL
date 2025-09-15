@@ -1,0 +1,56 @@
+The following generation flags are not valid and may be ignored: ['output_hidden_states']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+trainable params: 393,216 || all params: 464,380,928 || trainable%: 0.0847
+Iter:     50,  Train Loss:  1.43,  Train f1: 0.0962,  Val Loss:  1.299,  Val f1: 0.576,  test f1: 0.605, learning rate:0.0002
+Iter:    100,  Train Loss:  1.26,  Train f1: 0.534,  Val Loss:  1.217,  Val f1: 0.582,  test f1: 0.606, learning rate:0.0002
+Iter:    150,  Train Loss:  1.13,  Train f1: 0.744,  Val Loss:  1.127,  Val f1: 0.666,  test f1: 0.665, learning rate:0.0002
+Iter:    200,  Train Loss: 0.903,  Train f1: 0.646,  Val Loss: 0.9295,  Val f1: 0.716,  test f1: 0.711, learning rate:0.0002
+Iter:    250,  Train Loss:  1.24,  Train f1: 0.341,  Val Loss: 0.9693,  Val f1: 0.689,  test f1: 0.703, learning rate:0.0002
+Iter:    300,  Train Loss:  0.98,  Train f1: 0.575,  Val Loss: 0.9742,  Val f1: 0.698,  test f1: 0.697, learning rate:0.0002
+Iter:    350,  Train Loss: 0.846,  Train f1:  0.75,  Val Loss:  1.075,  Val f1: 0.658,  test f1:  0.68, learning rate:0.0002
+Iter:    400,  Train Loss: 0.678,  Train f1: 0.745,  Val Loss: 0.9978,  Val f1: 0.685,  test f1: 0.685, learning rate:0.0002
+Iter:    450,  Train Loss:  1.01,  Train f1: 0.747,  Val Loss:  1.046,  Val f1: 0.678,  test f1: 0.692, learning rate:0.0002
+Iter:    500,  Train Loss: 0.661,  Train f1: 0.816,  Val Loss:  1.022,  Val f1: 0.665,  test f1: 0.686, learning rate:0.0002
+Iter:    550,  Train Loss: 0.596,  Train f1: 0.752,  Val Loss: 0.8824,  Val f1: 0.719,  test f1: 0.731, learning rate:0.0002
+Iter:    600,  Train Loss: 0.488,  Train f1: 0.867,  Val Loss:  1.215,  Val f1: 0.619,  test f1: 0.638, learning rate:0.0002
+Iter:    650,  Train Loss: 0.182,  Train f1: 0.942,  Val Loss:  1.211,  Val f1: 0.648,  test f1: 0.649, learning rate:0.0002
+Iter:    700,  Train Loss: 0.458,  Train f1: 0.813,  Val Loss: 0.9874,  Val f1: 0.697,  test f1: 0.732, learning rate:0.0002
+Iter:    750,  Train Loss: 0.206,  Train f1:   1.0,  Val Loss:  1.176,  Val f1: 0.654,  test f1:  0.68, learning rate:0.0002
+Iter:    800,  Train Loss:  0.14,  Train f1:   1.0,  Val Loss:  1.096,  Val f1:  0.66,  test f1: 0.718, learning rate:0.0002
+Iter:    850,  Train Loss: 0.826,  Train f1: 0.873,  Val Loss:  1.137,  Val f1: 0.663,  test f1:  0.69, learning rate:0.0002
+Iter:    900,  Train Loss: 0.0986,  Train f1:   1.0,  Val Loss:  1.147,  Val f1: 0.661,  test f1:   0.7, learning rate:0.0001
+Iter:    950,  Train Loss: 0.0994,  Train f1:   1.0,  Val Loss:  1.111,  Val f1: 0.686,  test f1: 0.731, learning rate:0.0001
+Iter:   1000,  Train Loss: 0.264,  Train f1:  0.87,  Val Loss:  1.077,  Val f1: 0.692,  test f1: 0.725, learning rate:0.0001
+Iter:   1050,  Train Loss: 0.199,  Train f1:  0.94,  Val Loss:  1.105,  Val f1: 0.703,  test f1: 0.731, learning rate:0.0001
+Test Loss:  0.99,  Test F1:   0.73
+Precision, Recall and F1-Score...
+              precision    recall  f1-score   support
+
+           0     0.8631    0.8764    0.8697       259
+           1     0.4400    0.3793    0.4074        29
+           2     0.4103    0.4000    0.4051        40
+           3     0.2069    0.2143    0.2105        28
+
+    accuracy                         0.7303       356
+   macro avg     0.4801    0.4675    0.4732       356
+weighted avg     0.7262    0.7303    0.7280       356
+
+No optimization for a long time, auto-stopping...
+Test Loss:  0.99,  Test F1:   0.73
+Precision, Recall and F1-Score...
+              precision    recall  f1-score   support
+
+           0     0.8631    0.8764    0.8697       259
+           1     0.4400    0.3793    0.4074        29
+           2     0.4103    0.4000    0.4051        40
+           3     0.2069    0.2143    0.2105        28
+
+    accuracy                         0.7303       356
+   macro avg     0.4801    0.4675    0.4732       356
+weighted avg     0.7262    0.7303    0.7280       356
+
+Saving LoRA2 adapter to LoRA2-model...
+Error saving LoRA adapter: 'Qwen_LoRA_4' object has no attribute 'save_pretrained'
+✓ Model weights saved to LoRA2-model/pytorch_model.bin
+✓ Tokenizer saved to LoRA2-model
+✓ Test predictions saved to LoRA2-model/test_predictions.npy
+✓ LoRA2-DEP model saved in: /root/MentalQLM/LoRA2-model

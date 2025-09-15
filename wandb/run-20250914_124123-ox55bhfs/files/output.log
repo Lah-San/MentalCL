@@ -1,0 +1,9 @@
+Loading merged LoRA1 model for LoRA2-SAD training...
+Using model from: /root/MentalQLM/LLaMA-Factory/saves/Qwen1.5-0.5B-Chat/merged
+The following generation flags are not valid and may be ignored: ['output_hidden_states']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+trainable params: 393,216 || all params: 464,380,928 || trainable%: 0.0847
+Traceback (most recent call last):
+  File "/root/MentalQLM/multi_class_finetuning/SAD.py", line 93, in <module>
+    scheduler = ReduceLROnPlateau(optimizer, mode='min', factor=0.5, patience=6, verbose=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'

@@ -1,0 +1,12 @@
+{"time":"2025-09-14T22:14:06.26983574Z","level":"INFO","msg":"stream: starting","core version":"0.21.4"}
+{"time":"2025-09-14T22:14:10.675986074Z","level":"INFO","msg":"stream: created new stream","id":"2m3p2q3b"}
+{"time":"2025-09-14T22:14:10.676032414Z","level":"INFO","msg":"stream: started","id":"2m3p2q3b"}
+{"time":"2025-09-14T22:14:10.676067174Z","level":"INFO","msg":"writer: started","stream_id":"2m3p2q3b"}
+{"time":"2025-09-14T22:14:10.676097315Z","level":"INFO","msg":"sender: started","stream_id":"2m3p2q3b"}
+{"time":"2025-09-14T22:14:10.676151745Z","level":"INFO","msg":"handler: started","stream_id":"2m3p2q3b"}
+{"time":"2025-09-14T22:14:11.306838196Z","level":"ERROR","msg":"file transfer: upload: failed to upload: 400 Bad Request","task":"DefaultUploadTask{FileKind: 1, Path: /root/MentalQLM/wandb/run-20250914_221406-2m3p2q3b/files/wandb-metadata.json, Name: wandb-metadata.json, Url: https://storage.googleapis.com/wandb-production.appspot.com/worklah87-edith-cowan-university/llamafactory/2m3p2q3b/wandb-metadata.json?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com%2F20250914%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20250914T221411Z&X-Goog-Expires=86399&X-Goog-Signature=6f0e7a53c411b60c4cfd0c58a6e5c20cfd63b2a937adde85e79e1d2717c08bc15e8bbb3d227da69361d6df0da372020504e9fad03b0e70506254abcb4160aaad35fe94dd85e31ab473fb0e6a903ab5d9f64a0556d8619e8b0276ea48b9def02d7ccf3a343effa86e377d4551bfd48f11203823e456b065f7807d90de5f6e3c8ec47296c8dd39257c15d8611be0e2cdeb35143d3b9b6fd7ca8967e94da84a7cc2fc825723042c2ea05339656fe90f80b80badc5c3d0924700286e5a011055a348bf60a857d351a0ce5af0010d637b102ea1e0a71c21cb90c36c8c8e2f29aadbbed9080ff9b7a6aa639f350eba4e46515cbb7eed06c3d1224663c77120a1baf2c3&X-Goog-SignedHeaders=host&X-User=worklah87, Size: 565}"}
+{"time":"2025-09-14T22:14:19.025338169Z","level":"INFO","msg":"stream: closing","id":"2m3p2q3b"}
+{"time":"2025-09-14T22:14:19.598554428Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-09-14T22:14:19.990277226Z","level":"INFO","msg":"handler: closed","stream_id":"2m3p2q3b"}
+{"time":"2025-09-14T22:14:19.990462848Z","level":"INFO","msg":"sender: closed","stream_id":"2m3p2q3b"}
+{"time":"2025-09-14T22:14:19.990491598Z","level":"INFO","msg":"stream: closed","id":"2m3p2q3b"}

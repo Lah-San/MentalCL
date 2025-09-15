@@ -1,0 +1,11 @@
+{"time":"2025-09-14T12:41:24.120346683Z","level":"INFO","msg":"stream: starting","core version":"0.21.4"}
+{"time":"2025-09-14T12:41:24.442987546Z","level":"INFO","msg":"stream: created new stream","id":"ox55bhfs"}
+{"time":"2025-09-14T12:41:24.443161538Z","level":"INFO","msg":"stream: started","id":"ox55bhfs"}
+{"time":"2025-09-14T12:41:24.443237228Z","level":"INFO","msg":"writer: started","stream_id":"ox55bhfs"}
+{"time":"2025-09-14T12:41:24.443265858Z","level":"INFO","msg":"handler: started","stream_id":"ox55bhfs"}
+{"time":"2025-09-14T12:41:24.443343199Z","level":"INFO","msg":"sender: started","stream_id":"ox55bhfs"}
+{"time":"2025-09-14T12:41:25.626604849Z","level":"INFO","msg":"stream: closing","id":"ox55bhfs"}
+{"time":"2025-09-14T12:41:26.449191581Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-09-14T12:41:26.701344992Z","level":"INFO","msg":"handler: closed","stream_id":"ox55bhfs"}
+{"time":"2025-09-14T12:41:26.701585864Z","level":"INFO","msg":"sender: closed","stream_id":"ox55bhfs"}
+{"time":"2025-09-14T12:41:26.701605754Z","level":"INFO","msg":"stream: closed","id":"ox55bhfs"}

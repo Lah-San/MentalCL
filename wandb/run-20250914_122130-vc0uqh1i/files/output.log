@@ -1,0 +1,71 @@
+Starting LoRA2-DEP-SEVERITY training...
+Base model: /root/MentalQLM/LLaMA-Factory/saves/Qwen1.5-0.5B-Chat//merged
+The following generation flags are not valid and may be ignored: ['output_hidden_states']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+trainable params: 393,216 || all params: 464,380,928 || trainable%: 0.0847
+Iter:     50,  Train Loss:  1.43,  Train f1: 0.0962,  Val Loss:  1.299,  Val f1: 0.576,  test f1: 0.605, learning rate:0.0002
+Iter:    100,  Train Loss:  1.26,  Train f1: 0.534,  Val Loss:  1.217,  Val f1:  0.58,  test f1: 0.612, learning rate:0.0002
+Iter:    150,  Train Loss:  1.12,  Train f1: 0.744,  Val Loss:  1.135,  Val f1: 0.661,  test f1: 0.671, learning rate:0.0002
+Iter:    200,  Train Loss: 0.896,  Train f1: 0.646,  Val Loss: 0.9262,  Val f1: 0.713,  test f1: 0.711, learning rate:0.0002
+Iter:    250,  Train Loss:  1.24,  Train f1: 0.272,  Val Loss: 0.9526,  Val f1: 0.693,  test f1: 0.702, learning rate:0.0002
+Iter:    300,  Train Loss: 0.979,  Train f1: 0.575,  Val Loss: 0.9757,  Val f1: 0.703,  test f1: 0.695, learning rate:0.0002
+Iter:    350,  Train Loss: 0.828,  Train f1:  0.75,  Val Loss:  1.044,  Val f1: 0.666,  test f1: 0.684, learning rate:0.0002
+Iter:    400,  Train Loss: 0.693,  Train f1: 0.745,  Val Loss: 0.9667,  Val f1: 0.688,  test f1: 0.693, learning rate:0.0002
+Iter:    450,  Train Loss: 0.947,  Train f1: 0.747,  Val Loss:  1.017,  Val f1:   0.7,  test f1: 0.694, learning rate:0.0002
+Iter:    500,  Train Loss: 0.666,  Train f1: 0.816,  Val Loss:   1.01,  Val f1: 0.668,  test f1: 0.696, learning rate:0.0002
+Iter:    550,  Train Loss:  0.55,  Train f1: 0.752,  Val Loss: 0.8932,  Val f1: 0.716,  test f1:  0.73, learning rate:0.0002
+Iter:    600,  Train Loss: 0.443,  Train f1: 0.875,  Val Loss:  1.209,  Val f1: 0.637,  test f1: 0.637, learning rate:0.0002
+Iter:    650,  Train Loss: 0.139,  Train f1:   1.0,  Val Loss:  1.234,  Val f1: 0.641,  test f1: 0.655, learning rate:0.0002
+Iter:    700,  Train Loss: 0.537,  Train f1: 0.877,  Val Loss: 0.9702,  Val f1: 0.709,  test f1: 0.728, learning rate:0.0002
+Iter:    750,  Train Loss: 0.282,  Train f1: 0.935,  Val Loss:  1.121,  Val f1: 0.667,  test f1: 0.707, learning rate:0.0002
+Iter:    800,  Train Loss: 0.112,  Train f1:   1.0,  Val Loss:   1.08,  Val f1:  0.67,  test f1: 0.713, learning rate:0.0002
+Iter:    850,  Train Loss: 0.812,  Train f1: 0.873,  Val Loss:  1.108,  Val f1: 0.661,  test f1: 0.707, learning rate:0.0002
+Iter:    900,  Train Loss: 0.154,  Train f1:   1.0,  Val Loss:  1.068,  Val f1:  0.69,  test f1: 0.724, learning rate:0.0001
+Iter:    950,  Train Loss: 0.0629,  Train f1:   1.0,  Val Loss:  1.107,  Val f1: 0.699,  test f1: 0.725, learning rate:0.0001
+Iter:   1000,  Train Loss: 0.244,  Train f1: 0.868,  Val Loss:  1.079,  Val f1: 0.701,  test f1: 0.727, learning rate:0.0001
+Iter:   1050,  Train Loss: 0.145,  Train f1:  0.94,  Val Loss:  1.099,  Val f1: 0.684,  test f1: 0.727, learning rate:0.0001
+Test Loss:   1.0,  Test F1:   0.73
+Precision, Recall and F1-Score...
+              precision    recall  f1-score   support
+
+           0     0.8604    0.8803    0.8702       259
+           1     0.4286    0.4138    0.4211        29
+           2     0.4324    0.4000    0.4156        40
+           3     0.1538    0.1429    0.1481        28
+
+    accuracy                         0.7303       356
+   macro avg     0.4688    0.4592    0.4638       356
+weighted avg     0.7215    0.7303    0.7258       356
+
+No optimization for a long time, auto-stopping...
+Test Loss:   1.0,  Test F1:   0.73
+Precision, Recall and F1-Score...
+              precision    recall  f1-score   support
+
+           0     0.8604    0.8803    0.8702       259
+           1     0.4286    0.4138    0.4211        29
+           2     0.4324    0.4000    0.4156        40
+           3     0.1538    0.1429    0.1481        28
+
+    accuracy                         0.7303       356
+   macro avg     0.4688    0.4592    0.4638       356
+weighted avg     0.7215    0.7303    0.7258       356
+
+LoRA2-DEP-SEVERITY training completed!
+Saving LoRA2-DEP model to LoRA2-model...
+Error saving model: 'Qwen_LoRA_4' object has no attribute 'save_pretrained'
+✓ LoRA2-DEP model state dict saved to LoRA2-model/model_state_dict.pth
+✓ Tokenizer saved to LoRA2-model
+✓ Training configuration saved to LoRA2-model/training_config.json
+✓ Test predictions saved to LoRA2-model/test_predictions.npy
+
+ LoRA2-DEP training complete!
+ Model saved in: /root/MentalQLM/LoRA2-model
+ Task: Depression Severity Classification
+ Classes: ['minimum', 'mild', 'moderate', 'severe']
+ Architecture: Merged-LoRA1 → LoRA2-DEP
+ Check wandb dashboard for training metrics
+
+ Next Steps:
+  1. Run SAD.py using the same base model: /root/MentalQLM/LLaMA-Factory/saves/Qwen1.5-0.5B-Chat//merged
+  2. Evaluate both models using F1-Score.py
+  3. Compare performance across mental health tasks
